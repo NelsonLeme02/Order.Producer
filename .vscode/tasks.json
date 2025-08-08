@@ -1,0 +1,33 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "clean",
+			"type": "shell",
+			"command": "dotnet clean \"${workspaceFolder}/src/BoilerPlate.Web/BoilerPlate.Web.csproj\"",
+			"group": "build",
+			"problemMatcher": []
+		},
+		{
+			"label": "restore",
+			"type": "shell",
+			"command": "dotnet restore \"${workspaceFolder}/src/BoilerPlate.Web/BoilerPlate.Web.csproj\"",
+			"group": "build",
+			"problemMatcher": []
+		},
+		{
+			"label": "build",
+			"type": "shell",
+			"command": "dotnet build \"${workspaceFolder}/src/BoilerPlate.Web/BoilerPlate.Web.csproj\"",
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"problemMatcher": [],
+			"dependsOn": [
+				"dotnet clean",
+				"dotnet restore"
+			]
+		}
+	]
+}
