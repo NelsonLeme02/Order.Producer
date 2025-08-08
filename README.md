@@ -1,15 +1,15 @@
-# BoilerPlate - Arquitetura Hexagonal (.NET 10)
+# Order - Arquitetura Hexagonal (.NET 10)
 
 Este projeto é um modelo de arquitetura hexagonal (Ports & Adapters) utilizando .NET 10.0, pronto para ser utilizado como base para aplicações modernas, desacopladas e testáveis.
 
 ## Estrutura do Projeto
 
 - **src/**: Código-fonte principal, dividido em camadas:
-  - `BoilerPlate.Domain`: Entidades e interfaces do domínio.
-  - `BoilerPlate.Application`: Regras de negócio e casos de uso.
-  - `BoilerPlate.Adapters`: Adaptadores de entrada/saída (Controllers, Workers).
-  - `BoilerPlate.Infrastructure`: Implementações técnicas (banco, mensageria, etc).
-  - `BoilerPlate.Web`: API Web (ASP.NET).
+  - `Orders.Domain`: Entidades e interfaces do domínio.
+  - `Orders.Application`: Regras de negócio e casos de uso.
+  - `Orders.Adapters`: Adaptadores de entrada/saída (Controllers, Workers).
+  - `Orders.Infrastructure`: Implementações técnicas (banco, mensageria, etc).
+  - `Orders.Web`: API Web (ASP.NET).
 - **test/**: Projetos de testes unitários e de integração.
 - **devops/**: Arquivos de infraestrutura (Dockerfile, docker-compose).
 - **.env**: Variáveis de ambiente para configuração local e em containers.

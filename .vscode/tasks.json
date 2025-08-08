@@ -4,21 +4,21 @@
 		{
 			"label": "clean",
 			"type": "shell",
-			"command": "dotnet clean \"${workspaceFolder}/src/BoilerPlate.Web/BoilerPlate.Web.csproj\"",
+			"command": "dotnet clean \"${workspaceFolder}/src/Orders.Web/Orders.Web.csproj\"",
 			"group": "build",
 			"problemMatcher": []
 		},
 		{
 			"label": "restore",
 			"type": "shell",
-			"command": "dotnet restore \"${workspaceFolder}/src/BoilerPlate.Web/BoilerPlate.Web.csproj\"",
+			"command": "dotnet restore \"${workspaceFolder}/src/Orders.Web/Orders.Web.csproj\"",
 			"group": "build",
 			"problemMatcher": []
 		},
 		{
 			"label": "build",
 			"type": "shell",
-			"command": "dotnet build \"${workspaceFolder}/src/BoilerPlate.Web/BoilerPlate.Web.csproj\"",
+			"command": "dotnet build \"${workspaceFolder}/src/Orders.Web/Orders.Web.csproj\"",
 			"group": {
 				"kind": "build",
 				"isDefault": true

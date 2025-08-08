@@ -9,7 +9,7 @@
             "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build",
-            "program": "${workspaceFolder}/src/BoilerPlate.Web/bin/Debug/net10.0/BoilerPlate.Web.dll",
+            "program": "${workspaceFolder}/src/Orders.Web/bin/Debug/net10.0/Orders.Web.dll",
             "args": [],
             "cwd": "${workspaceFolder}",
             "stopAtEntry": false,
