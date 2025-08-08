@@ -12,7 +12,6 @@ services:
       - .env
     depends_on:
       - sqlserver
-      - rabbitmq
 
   sqlserver:
     image: mcr.microsoft.com/mssql/server:2022-latest
@@ -26,18 +25,5 @@ services:
     volumes:
       - sql_data:/var/opt/mssql
 
-  rabbitmq:
-    image: rabbitmq:3-management
-    container_name: rabbitmq
-    environment:
-      RABBITMQ_DEFAULT_USER: ${RABBIT_USER}
-      RABBITMQ_DEFAULT_PASS: ${RABBIT_PASSWORD}
-    ports:
-      - "${RABBIT_PORT}:5672"
-      - "${RABBIT_MANAGEMENT_PORT}:15672"
-    volumes:
-      - rabbit_data:/var/lib/rabbitmq
-
 volumes:
   sql_data:
-  rabbit_data:

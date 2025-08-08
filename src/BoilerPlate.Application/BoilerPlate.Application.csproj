@@ -7,7 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="BusinessRules\" />
+    <ProjectReference Include="..\BoilerPlate.Domain\BoilerPlate.Domain.csproj" />
+    <ProjectReference Include="..\BoilerPlate.Infrastructure\BoilerPlate.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

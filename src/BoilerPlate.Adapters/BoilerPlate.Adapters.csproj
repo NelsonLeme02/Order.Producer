@@ -7,12 +7,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Inbound\" />
-    <Folder Include="Inbound\Controller\" />
-    <Folder Include="Inbound\Worker\" />
-    <Folder Include="Outbound\" />
-    <Folder Include="Outbound\Controller\" />
-    <Folder Include="Outbound\Worker\" />
+    <PackageReference Include="Microsoft.AspNetCore" Version="2.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BoilerPlate.Infrastructure\BoilerPlate.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
